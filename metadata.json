@@ -1,0 +1,8 @@
+{
+  "name": "Remix: FINORA EduHub",
+  "description": "Tumbuh Bersama dalam Ekosistem Digital. Pusat Inkubasi Pengetahuan \u0026 Komunitas belajar webinar dan video berkualitas tanpa distraksi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

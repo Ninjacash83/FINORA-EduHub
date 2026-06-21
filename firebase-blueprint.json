@@ -1,0 +1,45 @@
+{
+  "collections": {
+    "videos": {
+      "path": "videos/{videoId}",
+      "schema": {
+        "id": "number",
+        "title": "string",
+        "category": "string",
+        "youtubeUrl": "string",
+        "documentUrl": "string",
+        "thumbnailUrl": "string",
+        "notes": "string",
+        "duration": "string",
+        "views": "number",
+        "likes": "number",
+        "uploadedAt": "string",
+        "author": "string"
+      },
+      "allow": {
+        "read": "true",
+        "write": "true"
+      }
+    },
+    "categories": {
+      "path": "categories/{categoryId}",
+      "schema": {
+        "name": "string"
+      },
+      "allow": {
+        "read": "true",
+        "write": "true"
+      }
+    },
+    "settings": {
+      "path": "settings/{settingId}",
+      "schema": {
+        "url": "string"
+      },
+      "allow": {
+        "read": "true",
+        "write": "true"
+      }
+    }
+  }
+}
